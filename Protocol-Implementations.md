@@ -1,5 +1,7 @@
 (for additions to this table, please comment in [#8](https://github.com/Microsoft/vscode-languageserver-protocol/issues/8))
 
+# Languages
+
 | Language | Maintainer |Status |
 |------|--------|----------|
 | C++ | MS |  [VS Code C++ extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
@@ -10,3 +12,12 @@
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
 | PHP| @felixfbecker | work in progress|
 | Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/vscode-languageserver-haxe)|
+
+# Linters
+| Linter | Maintainer |Status |
+|------|--------|----------|
+| vscode-tslint | MS |   |
+| vscode-jshint | MS |   |
+| vscode-eslint | MS |   |
+| vscode-jscs | MS | |
+| vscode-htmlhint| MS | |
