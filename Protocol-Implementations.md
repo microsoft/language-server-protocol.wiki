@@ -2,7 +2,7 @@
 
 # Language Servers
 
-| Language | Maintainer |Status |
+| Language | Maintainer ||
 |------|--------|----------|
 | C++ | MS |  [VS Code C++ extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
 | PowerShell | MS |  [VS Code PowerShell extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
@@ -15,7 +15,7 @@
 # Linter Servers
  Linter servers implement mostly the diagnostics portion of the protocol.
 
-| Linter | Maintainer |Status |
+| Linter | Maintainer ||
 |------|--------|----------|
 | vscode-tslint | MS |   |
 | vscode-jshint | MS |   |
@@ -26,7 +26,7 @@
 # Editors, IDE supporting the Protocol
 The following editors/IDEs provide client of the language protocol:
  
-| Editor/IDE | Maintainer |Status |
+| Editor/IDE | Maintainer ||
 |------|--------|----------|
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
 | Eclipse Che | CodeEnvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
@@ -34,7 +34,7 @@ The following editors/IDEs provide client of the language protocol:
 # SDKs
 An SDK/libraries support implementing the protocol in a particular language.
 
-| Language | Maintainer |Status |
+| Language | Maintainer ||
 |------|--------|----------|
 | node.js | MS | [vscode-languageserver-node](https://github.com/Microsoft/vscode-languageserver-node)  |
 | C# | MS | work in progress by @davwil  |
