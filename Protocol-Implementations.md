@@ -23,7 +23,7 @@
 | vscode-jscs | MS | |
 | vscode-htmlhint| MS | |
 
-# Editors, IDE supporting the Protocol
+# Editors, IDEs supporting the Protocol
 The following editors/IDEs provide client of the language protocol:
  
 | Editor/IDE | Maintainer ||
