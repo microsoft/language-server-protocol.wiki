@@ -11,7 +11,7 @@
 | Xtext | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext/blob/restructuring/plugins/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
 | PHP| @felixfbecker | work in progress|
-| Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/vscode-languageserver-haxe)|
+| Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
 
 # Linter Servers
  Linter servers implement mostly the diagnostics portion of the protocol.
@@ -40,4 +40,4 @@ An SDK/libraries support implementing the protocol in a particular language.
 | node.js | MS | [vscode-languageserver-node](https://github.com/Microsoft/vscode-languageserver-node)  |
 | C# | MS | work in progress by @davwil  |
 | Java | TypeFox |  [typefox/ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi) |
-
+| Haxe | | [vscode-languageserver-haxe](https://github.com/vshaxe/vscode-languageserver-haxe)|
