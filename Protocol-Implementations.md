@@ -11,6 +11,7 @@
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
 | PHP| @felixfbecker | work in progress|
 | Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
+| Java | @georgewfraser | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
 
 # Linter Servers
  Linter servers implement mostly the diagnostics portion of the protocol.
