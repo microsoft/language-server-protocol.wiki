@@ -30,7 +30,7 @@ The following editors/IDEs provide client of the language protocol:
 | Editor/IDE | Maintainer ||
 |------|--------|----------|
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
-| Eclipse Che | CodeEnvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
+| Eclipse Che | Codenvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
 
 # SDKs
 An SDK/libraries support implementing the protocol in a particular language.
