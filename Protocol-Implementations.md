@@ -9,23 +9,11 @@
 | JSON | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/json)|
 | Xtext | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext/blob/restructuring/plugins/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
-| PHP| @felixfbecker | work in progress|
 | Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
 | Java | @georgewfraser | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
 
-# Linter Servers
- Linter servers implement mostly the diagnostics portion of the protocol.
-
-| Linter | Maintainer ||
-|------|--------|----------|
-| vscode-tslint | MS |   |
-| vscode-jshint | MS |   |
-| vscode-eslint | MS |   |
-| vscode-jscs | MS | |
-| vscode-htmlhint| MS | |
-
 # Editors, IDEs supporting the Protocol
-The following editors/IDEs provide client of the language protocol:
+The following editors/IDEs support the language protocol:
  
 | Editor/IDE | Maintainer ||
 |------|--------|----------|
