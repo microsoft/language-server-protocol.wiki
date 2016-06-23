@@ -1,4 +1,4 @@
-The protocol did was not created out of thin air, but it builds up on work done by many others. Here is a brief history of the protocol.
+The protocol did was not created out of thin air, but it builds up on work and experiences from many others. Here is a brief history of the protocol.
 
 Editors like vim or emacs have used language servers or demons to provide semantic auto complete support since a while.
 
