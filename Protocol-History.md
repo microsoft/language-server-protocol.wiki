@@ -1,1 +1,11 @@
-TO DO
+The protocol did was not created out of thin air, but it builds up on work done by many others. Here is a brief history of the protocol.
+
+Editors like vim or emacs have used language servers or demons to provide semantic auto complete support since a while.
+
+This concept was picked up by [OmniSharp](http://www.omnisharp.net/). OmniSharp provides auto complete and other rich editing features for C#. Initially OmniSharp used the http protocol with a JSON payload. OmniSharp has been integrated into several [editors](http://www.omnisharp.net/#integrations). One of them was VS Code.
+    
+Around the same time Microsoft started the work on a TypeScript language server, with the idea to support TypeScript in editors like emacs and sublime. The [TypeScript Server](https://github.com/Microsoft/TypeScript/tree/master/src/server) communicates through stdin/stdout with the server process and uses a JSON payload inspired by the [V8 debugger protocol](https://github.com/v8/v8/wiki/Debugging-Protocol) for requests and responses. This TypeScript server has been integrated into the [TypeScript Sublime plugin](https://github.com/Microsoft/TypeScript-Sublime-Plugin). VS Code also integrated this language server. 
+
+After having consumed two different language servers in VS Code, we started to think about a common language-server-protocol. The idea was if you implement a new language server, then use a common protocol. In this way VS Code can provide a generic client for this protocol and therefore simplify the consumption of a language server. The language server protocol picked [JSON-RPC](http://www.jsonrpc.org/) as its remote procedure call protocol. The protocol used the TypeScript server protocol as a starting point. The goal was to make the protocol more general and also language neutral. In addition, the protocol should work with servers that support different features. Therefore, it introduced so called `capabilities` that enable a server to communicate its features to the host of the server. 
+
+The first consumers of this protocol were `linters` that were kept alive and where running as a server. The protocol was then enriched with full language features inspired by the [VS Code language API](https://code.visualstudio.com/docs/extensionAPI/vscode-api#_languages). The VS Code PowerShell extension was among the first adopters of the full common language server protocol. 
