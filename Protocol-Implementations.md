@@ -2,7 +2,7 @@
 
 # Language Servers
 
-| Language | Maintainer ||
+| Language | Maintainer | Repository |
 |------|--------|----------|
 | C++ | MS |  [VS Code C++ extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
 | PowerShell | MS |  [VS Code PowerShell extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
