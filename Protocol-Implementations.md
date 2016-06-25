@@ -12,6 +12,7 @@
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
 | Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
 | Java | @georgewfraser | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
+| RAML | [RAML Workgroup](http://raml.org/about/workgroup) | [raml-language-server](https://github.com/raml-org/raml-language-server) Work in Progress |
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
