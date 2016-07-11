@@ -4,7 +4,7 @@
 | Language | Maintainer | Repository |
 |------|--------|----------|
 | C++ | MS |  [VS Code C++ extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
-| C# | [OmniSharp](http://www.omnisharp.net/) |  [VS Code, Atom, ... Extension](https://github.com/OmniSharp/omnisharp-node-client/blob/master/languageserver/server.ts) |
+| C# | [OmniSharp](http://www.omnisharp.net/) | [Many integrations](http://www.omnisharp.net/#integrations), [repository](https://github.com/OmniSharp/omnisharp-node-client/blob/master/languageserver/server.ts) |
 | PowerShell | MS |  [VS Code PowerShell extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
 | JSON | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/json)|
 | CSS/LESS/SASS | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/css)|
