@@ -21,6 +21,7 @@ The following editors/IDEs support the language protocol:
 |------|--------|----------|
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
 | Eclipse Che | Codenvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
+| Eclipse IDE | Eclipse Community | [Eclipse (work in progress)](https://github.com/eclipselabs/eclipse-language-service) |
 
 # SDKs
 An SDK/libraries support implementing the protocol in a particular language.
