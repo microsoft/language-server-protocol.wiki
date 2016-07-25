@@ -13,6 +13,8 @@
 | Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
 | Java | @georgewfraser | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
 | RAML | [RAML Workgroup](http://raml.org/about/workgroup) | [raml-language-server](https://github.com/raml-org/raml-language-server) Work in Progress |
+| [API Elements](http://api-elements.readthedocs.io/en/latest/) | @XVincentX | [vscode-apielements](https://github.com/XVincentX/vscode-apielements) |
+
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
