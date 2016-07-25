@@ -10,10 +10,10 @@
 | CSS/LESS/SASS | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/css)|
 | Xtext | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext-core/blob/master/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
-| Haxe | @nadako | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
-| Java | @georgewfraser | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
+| Haxe | [Dan Korostelev (@nadako)](https://github.com/nadako) | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
+| Java | [@georgewfraser](https://github.com/georgewfraser) | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
 | RAML | [RAML Workgroup](http://raml.org/about/workgroup) | [raml-language-server](https://github.com/raml-org/raml-language-server) Work in Progress |
-| [API Elements](http://api-elements.readthedocs.io/en/latest/) | @XVincentX | [vscode-apielements](https://github.com/XVincentX/vscode-apielements) |
+| [API Elements](http://api-elements.readthedocs.io/en/latest/) | [Vincenzo Chianese(@XVincentX)](https://github.com/XVincentX) | [vscode-apielements](https://github.com/XVincentX/vscode-apielements) |
 
 
 # Editors, IDEs supporting the Protocol
