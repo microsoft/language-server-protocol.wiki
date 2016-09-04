@@ -36,5 +36,5 @@ An SDK/libraries support implementing the protocol in a particular language.
 | node.js | MS | [vscode-languageserver-node](https://github.com/Microsoft/vscode-languageserver-node)  |
 | C# | MS | work in progress by @davwil  |
 | Java | TypeFox |  [typefox/ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi) |
-| Haxe | @nadako | [vscode-languageserver-haxe](https://github.com/vshaxe/vscode-languageserver-haxe)|
+| Haxe | @nadako | [language-server-protocol-haxe](https://github.com/vshaxe/language-server-protocol-haxe)|
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
