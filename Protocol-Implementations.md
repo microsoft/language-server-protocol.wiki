@@ -13,7 +13,7 @@
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
 | Haxe | [Dan Korostelev (@nadako)](https://github.com/nadako) | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
 | Java (javac) | [@georgewfraser](https://github.com/georgewfraser) | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
-| Java (Eclipse)| [RedHat](http://developers.redhat.com/blog/2016/08/01/a-week-of-hacking-the-java-language-server/) | [java-language-server](https://github.com/gorkem/java-language-server)|
+| Java (Eclipse)| Eclipse, [RedHat](http://developers.redhat.com/blog/2016/08/01/a-week-of-hacking-the-java-language-server/) | [java-language-server](https://github.com/gorkem/java-language-server), becoming [Eclipse JDTLS](https://projects.eclipse.org/projects/eclipse.jdt.jdtls)|
 | RAML | [RAML Workgroup](http://raml.org/about/workgroup) | [raml-language-server](https://github.com/raml-org/raml-language-server) Work in Progress |
 | [API Elements](http://api-elements.readthedocs.io/en/latest/) | [Vincenzo Chianese(@XVincentX)](https://github.com/XVincentX) | [vscode-apielements](https://github.com/XVincentX/vscode-apielements) |
 | groovy | [Palantir](https://github.com/palantir) | [groovy-language-server](https://github.com/palantir/groovy-language-server/)|
@@ -25,8 +25,8 @@ The following editors/IDEs support the language protocol:
 | Editor/IDE | Maintainer ||
 |------|--------|----------|
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
-| Eclipse Che | Codenvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
-| Eclipse IDE | Eclipse Community | [Eclipse (work in progress)](https://github.com/eclipselabs/eclipse-language-service) |
+| Eclipse Che | Eclipse,Codenvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
+| Eclipse IDE | Eclipse,Red Hat | [Eclipse IDE](https://github.com/eclipselabs/eclipse-language-service) |
 
 # SDKs
 An SDK/libraries support implementing the protocol in a particular language.
@@ -35,6 +35,6 @@ An SDK/libraries support implementing the protocol in a particular language.
 |------|--------|----------|
 | node.js | MS | [vscode-languageserver-node](https://github.com/Microsoft/vscode-languageserver-node)  |
 | C# | MS | work in progress by @davwil  |
-| Java | TypeFox |  [typefox/ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi) |
+| Java | Eclipse, TypeFox |  [typefox/ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi), becoming [Eclipse LSP4J](https://projects.eclipse.org/projects/technology.lsp4j) |
 | Haxe | @nadako | [language-server-protocol-haxe](https://github.com/vshaxe/language-server-protocol-haxe)|
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
