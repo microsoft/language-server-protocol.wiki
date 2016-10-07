@@ -38,3 +38,5 @@ An SDK/libraries support implementing the protocol in a particular language.
 | Java | Eclipse, TypeFox |  [typefox/ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi), becoming [Eclipse LSP4J](https://projects.eclipse.org/projects/technology.lsp4j) |
 | Haxe | @nadako | [language-server-protocol-haxe](https://github.com/vshaxe/language-server-protocol-haxe)|
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
+| Rust | [Bruno Medeiros](https://github.com/bruno-medeiros) | [RustLSP](https://github.com/RustDT/RustLSP)|
+
