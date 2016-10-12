@@ -17,6 +17,8 @@
 | RAML | [RAML Workgroup](http://raml.org/about/workgroup) | [raml-language-server](https://github.com/raml-org/raml-language-server) Work in Progress |
 | [API Elements](http://api-elements.readthedocs.io/en/latest/) | [Vincenzo Chianese(@XVincentX)](https://github.com/XVincentX) | [vscode-apielements](https://github.com/XVincentX/vscode-apielements) |
 | groovy | [Palantir](https://github.com/palantir) | [groovy-language-server](https://github.com/palantir/groovy-language-server/)|
+|OCaml/Reason| [freebroccolo](https://github.com/freebroccolo) | [vscode-reasonml](https://github.com/freebroccolo/vscode-reasonml)|
+
 
 
 # Editors, IDEs supporting the Protocol
