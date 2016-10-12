@@ -1,11 +1,13 @@
 (for additions to this table, please comment in [#8](https://github.com/Microsoft/vscode-languageserver-protocol/issues/8))
 
 # Language Servers
+They are listed in chronological order of appearance.
+
 | Language | Maintainer | Repository |
 |------|--------|----------|
+| PowerShell | MS |  [VS Code PowerShell extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
 | C++ | MS |  [VS Code C++ extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
 | C# | [OmniSharp](http://www.omnisharp.net/) | [Many integrations](http://www.omnisharp.net/#integrations), [repository](https://github.com/OmniSharp/omnisharp-node-client/blob/master/languageserver/server.ts) |
-| PowerShell | MS |  [VS Code PowerShell extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
 | JSON | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/json)|
 | CSS/LESS/SASS | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/css)|
 | [Xtext language framework](https://www.eclipse.org/Xtext/) | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext-core/blob/master/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
@@ -13,11 +15,15 @@
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
 | Haxe | [Dan Korostelev (@nadako)](https://github.com/nadako) | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
 | Java (javac) | [@georgewfraser](https://github.com/georgewfraser) | [Javac based Java support](https://github.com/georgewfraser/vscode-javac)|
-| Java (Eclipse)| Eclipse, [RedHat](http://developers.redhat.com/blog/2016/08/01/a-week-of-hacking-the-java-language-server/) | [java-language-server](https://github.com/gorkem/java-language-server), becoming [Eclipse JDTLS](https://projects.eclipse.org/projects/eclipse.jdt.jdtls)|
 | RAML | [RAML Workgroup](http://raml.org/about/workgroup) | [raml-language-server](https://github.com/raml-org/raml-language-server) Work in Progress |
 | [API Elements](http://api-elements.readthedocs.io/en/latest/) | [Vincenzo Chianese(@XVincentX)](https://github.com/XVincentX) | [vscode-apielements](https://github.com/XVincentX/vscode-apielements) |
 | groovy | [Palantir](https://github.com/palantir) | [groovy-language-server](https://github.com/palantir/groovy-language-server/)|
+| Java (Eclipse)| Eclipse, [RedHat](http://developers.redhat.com/blog/2016/08/01/a-week-of-hacking-the-java-language-server/) | [java-language-server](https://github.com/gorkem/java-language-server), becoming [Eclipse JDTLS](https://projects.eclipse.org/projects/eclipse.jdt.jdtls)|
 |OCaml/Reason| [freebroccolo](https://github.com/freebroccolo) | [vscode-reasonml](https://github.com/freebroccolo/vscode-reasonml)|
+|Go| [Sourcegraph](https://sourcegraph.com/) | [sourcegraph-go](https://github.com/sourcegraph/sourcegraph-go/tree/master/langserver)|
+
+
+
 
 
 
