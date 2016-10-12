@@ -8,7 +8,7 @@
 | PowerShell | MS |  [VS Code PowerShell extension] (https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
 | JSON | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/json)|
 | CSS/LESS/SASS | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/css)|
-| Xtext | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext-core/blob/master/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
+| Xtext ([meta language framework](https://www.eclipse.org/Xtext/)) | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext-core/blob/master/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
 | Crane PHP| [HvyIndustries](https://github.com/HvyIndustries) | [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=HvyIndustries.crane)|
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
 | Haxe | [Dan Korostelev (@nadako)](https://github.com/nadako) | [VS Code Haxe extension](https://github.com/vshaxe/haxe-languageserver)|
