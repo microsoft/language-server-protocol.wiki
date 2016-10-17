@@ -40,7 +40,7 @@ An SDK/libraries support implementing the protocol in a particular language.
 | Language | Maintainer ||
 |------|--------|----------|
 | node.js | MS | [vscode-languageserver-node](https://github.com/Microsoft/vscode-languageserver-node)  |
-| C# | MS | work in progress by @davwil  |
+| C# | MS | work in progress by @daviwil  |
 | Java | Eclipse, TypeFox |  [typefox/ls-api](https://github.com/TypeFox/ls-api/tree/master/io.typefox.lsapi/src/main/java/io/typefox/lsapi), becoming [Eclipse LSP4J](https://projects.eclipse.org/projects/technology.lsp4j) |
 | Haxe | @nadako | [language-server-protocol-haxe](https://github.com/vshaxe/language-server-protocol-haxe)|
 | PHP | [Felix Becker](https://github.com/felixfbecker) | [php-language-server](https://github.com/felixfbecker/php-language-server)|
