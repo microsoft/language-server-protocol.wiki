@@ -21,9 +21,9 @@ They are listed in chronological order of appearance.
 | Java (Eclipse)| Eclipse, [RedHat](http://developers.redhat.com/blog/2016/08/01/a-week-of-hacking-the-java-language-server/) | [java-language-server](https://github.com/gorkem/java-language-server), becoming [Eclipse JDTLS](https://projects.eclipse.org/projects/eclipse.jdt.jdtls)|
 |OCaml/Reason| [freebroccolo](https://github.com/freebroccolo) | [vscode-reasonml](https://github.com/freebroccolo/vscode-reasonml)|
 |Go| [Sourcegraph](https://sourcegraph.com/) | [sourcegraph-go](https://github.com/sourcegraph/sourcegraph-go/tree/master/langserver)|
+|Rust| [jonathandturner](https://github.com/jonathandturner) | [rustls](https://github.com/jonathandturner/rustls)|
 
-
-
+https://github.com/jonathandturner/rustls
 
 
 
