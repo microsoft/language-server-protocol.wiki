@@ -22,6 +22,7 @@ They are listed in chronological order of appearance.
 |OCaml/Reason| [freebroccolo](https://github.com/freebroccolo) | [vscode-reasonml](https://github.com/freebroccolo/vscode-reasonml)|
 |Go| [Sourcegraph](https://sourcegraph.com/) | [sourcegraph-go](https://github.com/sourcegraph/go-langserver)|
 |Rust| [Jonathan Turner](https://github.com/jonathandturner) | [rustls](https://github.com/jonathandturner/rustls)|
+|Scala| [Iulian Dragos](https://github.com/dragos) | [dragos-vscode-scala](https://github.com/dragos/dragos-vscode-scala)|
 
 
 
