@@ -23,7 +23,7 @@ They are listed in chronological order of appearance.
 |Go| [Sourcegraph](https://sourcegraph.com/) | [sourcegraph-go](https://github.com/sourcegraph/go-langserver)|
 |Rust| [Jonathan Turner](https://github.com/jonathandturner) | [rustls](https://github.com/jonathandturner/rustls)|
 |Scala| [Iulian Dragos](https://github.com/dragos) | [dragos-vscode-scala](https://github.com/dragos/dragos-vscode-scala)|
-
+|[Polymer](https://www.polymer-project.org)| [Polymer Team](https://github.com/Polymer) | [polymer-editor-service](https://github.com/Polymer/polymer-editor-service)|
 
 
 # Editors, IDEs supporting the Protocol
