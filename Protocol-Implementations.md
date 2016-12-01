@@ -33,7 +33,7 @@ The following editors/IDEs support the language protocol:
 |------|--------|----------|
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
 | Eclipse Che | Eclipse,Codenvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
-| Eclipse IDE | Eclipse,Red Hat | [Eclipse IDE](https://github.com/eclipselabs/eclipse-language-service) |
+| Eclipse IDE | Eclipse,Red Hat | [Eclipse community](https://projects.eclipse.org/projects/technology.lsp4e/who), [Eclipse LSP4E](https://projects.eclipse.org/projects/technology.lsp4e) |
 
 # SDKs
 An SDK/libraries support implementing the protocol in a particular language.
