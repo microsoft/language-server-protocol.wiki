@@ -25,6 +25,7 @@ They are listed in chronological order of appearance.
 |Scala| [Iulian Dragos](https://github.com/dragos) | [dragos-vscode-scala](https://github.com/dragos/dragos-vscode-scala)|
 |[Polymer](https://www.polymer-project.org)| [Polymer Team](https://github.com/Polymer) | [polymer-editor-service](https://github.com/Polymer/polymer-editor-service)|
 |[Julia](http://julialang.org/)| [Contributors](https://github.com/JuliaEditorSupport/LanguageServer.jl/graphs/contributors) | [Julia language server](https://github.com/JuliaEditorSupport/LanguageServer.jl)|
+|Python| [Palantir Technologies](https://github.com/palantir) | [python-language-server](https://github.com/palantir/python-language-server)|
 
 
 # Editors, IDEs supporting the Protocol
