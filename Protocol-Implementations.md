@@ -36,7 +36,8 @@ The following editors/IDEs support the language protocol:
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
 | Eclipse Che | Eclipse,Codenvy/TypeFox | [Che](https://github.com/eclipse/che/issues/1287) |
 | Eclipse IDE | Eclipse,Red Hat | [Eclipse community](https://projects.eclipse.org/projects/technology.lsp4e/who), [Eclipse LSP4E](https://projects.eclipse.org/projects/technology.lsp4e) |
-| emacs | [Vibhav Pant](https://github.com/vibhavp) | [emacs language server client](https://github.com/vibhavp/emacs-lsp)
+| emacs | [Vibhav Pant](https://github.com/vibhavp) | [emacs language server client](https://github.com/vibhavp/emacs-lsp) |
+|[GNOME Builder](https://wiki.gnome.org/Apps/Builder)| [gnome.org](https://wiki.gnome.org/Apps/Builder/) | [language server client](https://git.gnome.org/browse/gnome-builder/tree/libide/langserv) |
 
 # SDKs
 An SDK/libraries support implementing the protocol in a particular language.
