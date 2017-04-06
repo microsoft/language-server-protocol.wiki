@@ -28,6 +28,7 @@ They are listed in chronological order of appearance.
 |Python| [Palantir Technologies](https://github.com/palantir) | [python-language-server](https://github.com/palantir/python-language-server)|
 |[Isabelle](https://www.cl.cam.ac.uk/research/hvg/Isabelle/) | [Makarius Wenzel](https://github.com/makarius) | [sources](https://bitbucket.org/makarius/isabelle/src/09b872c58c32/src/Tools/VSCode)|
 |[GraphQL](http://graphql.org/) | GraphQL community | [Server in GraphQL](https://github.com/graphql/graphql-language-service)|
+|[TypeScript](https://www.typescriptlang.org/) | [Sourcegraph](https://sourcegraph.com/) | [javascript-typescript](https://github.com/sourcegraph/javascript-typescript-langserver)|
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
