@@ -29,6 +29,8 @@ They are listed in chronological order of appearance.
 |[Isabelle](https://www.cl.cam.ac.uk/research/hvg/Isabelle/) | [Makarius Wenzel](https://github.com/makarius) | [sources](https://bitbucket.org/makarius/isabelle/src/09b872c58c32/src/Tools/VSCode)|
 |[GraphQL](http://graphql.org/) | GraphQL community | [Server in GraphQL](https://github.com/graphql/graphql-language-service)|
 |[TypeScript](https://www.typescriptlang.org/) | work in progress by [Sourcegraph](https://sourcegraph.com/) | [javascript-typescript](https://github.com/sourcegraph/javascript-typescript-langserver)|
+|[ember](https://ember-cli.com/) | [Ember community](https://github.com/emberwatch) | [ember language server](https://github.com/emberwatch/ember-language-server)|
+
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
