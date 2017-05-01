@@ -30,7 +30,7 @@ They are listed in chronological order of appearance.
 |[GraphQL](http://graphql.org/) | GraphQL community | [Server in GraphQL](https://github.com/graphql/graphql-language-service)|
 |[TypeScript](https://www.typescriptlang.org/) | work in progress by [Sourcegraph](https://sourcegraph.com/) | [javascript-typescript](https://github.com/sourcegraph/javascript-typescript-langserver)|
 |[ember](https://ember-cli.com/) | [Ember community](https://github.com/emberwatch) | [ember language server](https://github.com/emberwatch/ember-language-server)|
-|PHP | [Inteliphense](https://github.com/bmewburn/intelephense) | [inteliphense](https://github.com/bmewburn/vscode-intelephense)|
+|PHP | [Ben Mewburn](https://github.com/bmewburn) | [inteliphense](https://github.com/bmewburn/intelephense)|
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
