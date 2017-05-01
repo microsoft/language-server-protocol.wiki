@@ -7,7 +7,7 @@ They are listed in chronological order of appearance.
 |------|--------|----------|
 | PowerShell | MS |  [VS Code PowerShell extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.PowerShell) |
 | C++ | MS |  [VS Code C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) |
-| C# | [OmniSharp](http://www.omnisharp.net/) | [Many integrations](http://www.omnisharp.net/#integrations), [repository](https://github.com/OmniSharp/csharp-language-server-protocol) |
+| C# | [OmniSharp](http://www.omnisharp.net/) | [csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol) |
 | JSON | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/json)|
 | CSS/LESS/SASS | MS | [Bundled with VS Code](https://github.com/Microsoft/vscode/tree/master/extensions/css)|
 | [Xtext language framework](https://www.eclipse.org/Xtext/) | Eclipse | [Eclipse Xtext](https://github.com/eclipse/xtext-core/blob/master/org.eclipse.xtext.ide/src/org/eclipse/xtext/ide/server/LanguageServerImpl.xtend)|
