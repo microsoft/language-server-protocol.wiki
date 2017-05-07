@@ -31,6 +31,7 @@ They are listed in chronological order of appearance.
 |[TypeScript](https://www.typescriptlang.org/) | work in progress by [Sourcegraph](https://sourcegraph.com/) | [javascript-typescript](https://github.com/sourcegraph/javascript-typescript-langserver)|
 |[ember](https://ember-cli.com/) | [Ember community](https://github.com/emberwatch) | [ember language server](https://github.com/emberwatch/ember-language-server)|
 |PHP | [Ben Mewburn](https://github.com/bmewburn) | [inteliphense](https://github.com/bmewburn/intelephense)|
+|C++| [llvm-project](http://llvm.org/viewvc/llvm-project/) | [clangd](http://llvm.org/viewvc/llvm-project/clang-tools-extra/trunk/clangd/)|
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
