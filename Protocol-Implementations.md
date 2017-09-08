@@ -42,6 +42,7 @@ They are listed in chronological order of appearance.
 |[Dockerfiles](https://docs.docker.com/engine/reference/builder/)| [Remy Suen](https://github.com/rcjsuen) | [dockerfile-language-server](https://github.com/rcjsuen/dockerfile-language-server-nodejs)|
 |[Haskell](https://docs.docker.com/engine/reference/builder/)| [Alan Zimmerman](https://github.com/alanz) | [haskell-ide-engine](https://github.com/haskell/haskell-ide-engine)|
 |[MSBuild](https://github.com/Microsoft/msbuild)| [Adam Friedman](https://github.com/tintoy) | [msbuild-project-tools-vscode](https://github.com/tintoy/msbuild-project-tools-vscode)|
+|TypeScript| [Prabir Shrestha](https://github.com/prabirshrestha) | [typescript-language-server](https://github.com/prabirshrestha/typescript-language-server)|
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
