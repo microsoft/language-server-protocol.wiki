@@ -43,6 +43,7 @@ They are listed in chronological order of appearance.
 |[Haskell](https://docs.docker.com/engine/reference/builder/)| [Alan Zimmerman](https://github.com/alanz) | [haskell-ide-engine](https://github.com/haskell/haskell-ide-engine)|
 |[MSBuild](https://github.com/Microsoft/msbuild)| [Adam Friedman](https://github.com/tintoy) | [msbuild-project-tools-vscode](https://github.com/tintoy/msbuild-project-tools-vscode)|
 |TypeScript| [Prabir Shrestha](https://github.com/prabirshrestha) | [typescript-language-server](https://github.com/prabirshrestha/typescript-language-server)|
+|Vue| [Pine Wu](https://github.com/octref) & [@HerringtonDarkholme](https://github.com/HerringtonDarkholme) | [vuejs/vetur](https://github.com/vuejs/vetur)
 
 # Editors, IDEs supporting the Protocol
 The following editors/IDEs support the language protocol:
