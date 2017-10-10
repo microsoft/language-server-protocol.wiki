@@ -50,7 +50,7 @@ They are listed in chronological order of appearance.
 |YAML| [Red Hat Developers](https://github.com/redhat-developer) | [yaml-language-server](https://github.com/redhat-developer/yaml-language-server)|
 |Puppet| [Puppetlabs](https://github.com/jpogran) | [puppet language server](https://github.com/jpogran/puppet-vscode/tree/master/server)|
 |TypeCobol| [TypeCobol](https://github.com/TypeCobolTeam) | [TypeCobol language server](https://github.com/TypeCobolTeam/TypeCobol/tree/master/TypeCobol.LanguageServer)|
-|Solidity|Kodebox| [Solidity language server](https://github.com/CodeChain-io/solidity-language-server|
+|Solidity|Kodebox| [Solidity language server](https://github.com/CodeChain-io/solidity-language-server)|
 
 The following editors/IDEs support the language protocol:
  
