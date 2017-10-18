@@ -1,5 +1,8 @@
 SDK/libraries supporting implementing the language server protocol in a particular language.
 
+* [[Protocol Implementations]] lists the Language Server implementations that support the language server protocol.
+* [[Tools supporting the Language Server Protocol]] lists the tools that support the language server protocol.
+
 | Language | Maintainer ||
 |------|--------|----------|
 | node.js | MS | [vscode-languageserver-node](https://github.com/Microsoft/vscode-languageserver-node)  |
