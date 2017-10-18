@@ -1,5 +1,8 @@
 (for additions to this table, please comment in [#8](https://github.com/Microsoft/vscode-languageserver-protocol/issues/8))
 
+* [[Protocol Implementations]] lists the Language Server implementations that support the language server protocol.
+* [[Language Server Protocol SDKs]] lists the SDKs that are available to implement language servers in different languages.
+
  | Editor/IDE | Maintainer ||
 |------|--------|----------|
 | VS Code | MS | [vscode](https://code.visualstudio.com)  |
