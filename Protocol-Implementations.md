@@ -1,5 +1,8 @@
 (for additions to this table, please comment in [#8](https://github.com/Microsoft/vscode-languageserver-protocol/issues/8))
 
+* [[Tools supporting the Language Server Protocol]] lists the tools that support the language server protocol.
+* [[Language Server Protocol SDKs]] lists the SDKs that are available to implement language servers in different languages.
+
 The language servers are listed in chronological order of appearance.
 
 | Language | Maintainer | Repository |
