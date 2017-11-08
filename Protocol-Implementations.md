@@ -53,4 +53,4 @@ The language servers are listed in chronological order of appearance.
 |Puppet| [Puppetlabs](https://github.com/jpogran) | [puppet language server](https://github.com/jpogran/puppet-vscode/tree/master/server)|
 |TypeCobol| [TypeCobol](https://github.com/TypeCobolTeam) | [TypeCobol language server](https://github.com/TypeCobolTeam/TypeCobol/tree/master/TypeCobol.LanguageServer)|
 |Solidity|Kodebox| [Solidity language server](https://github.com/CodeChain-io/solidity-language-server)|
-
+|Scala|[scalameta](https://github.com/scalameta)| [Scala language server](https://github.com/scalameta/language-server)|
